@@ -1,0 +1,574 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://government-benefits-scheme11.vercel.app/
+Subject: Government Benefits & Scheme Navigator
+Date: Fri, 18 Dec 2026 10:27:27 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--n7IVE6uliVLzcrjYuNxsgJE4CBJlzNARu4dKwjqakA----"
+
+
+------MultipartBoundary--n7IVE6uliVLzcrjYuNxsgJE4CBJlzNARu4dKwjqakA----
+Content-Type: text/html
+Content-ID: <frame-68C512B769F3BF60FFE9DB4F2337D8DB@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://government-benefits-scheme11.vercel.app/
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-1398a388-825f-4a2a-ad97-faf5b4243443@mhtml.blink" />
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Government Benefits &amp; Scheme Navigator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+Devanagari:wght@400;500;600&amp;family=Noto+Sans+Kannada:wght@400;500;600&amp;family=Noto+Sans+Telugu:wght@400;500;600&amp;family=Noto+Sans+Tamil:wght@400;500;600&amp;display=swap" rel="stylesheet">
+
+</head>
+<body>
+<div id="alerts"></div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="https://government-benefits-scheme11.vercel.app/#/home" id="brand"><span class="logo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="m8.5 12 2.5 2.5 4.5-5"></path></svg></span><span>Government Benefits &amp; Scheme Navigator</span></a>
+    <nav class="main" id="nav"><a href="https://government-benefits-scheme11.vercel.app/#/home" class="on">Home</a><a href="https://government-benefits-scheme11.vercel.app/#/farmer" class="">Farmer</a><a href="https://government-benefits-scheme11.vercel.app/#/student" class="">Student</a><a href="https://government-benefits-scheme11.vercel.app/#/schemes" class="">Schemes</a><a href="https://government-benefits-scheme11.vercel.app/#/check" class="">Eligibility</a><a href="https://government-benefits-scheme11.vercel.app/#/reminders" class="">Reminders</a><a href="https://government-benefits-scheme11.vercel.app/#/dashboard" class="">Dashboard</a></nav>
+    <div class="lang"><svg class="i" viewBox="0 0 24 24" id="gicon"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"></path></svg>
+      <select id="langSel" aria-label="Language"><option value="en" selected="">English</option><option value="kn">ಕನ್ನಡ</option><option value="hi">हिन्दी</option><option value="te">తెలుగు</option><option value="ta">தமிழ்</option></select></div>
+    <button class="burger" id="burger" aria-label="Menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+  </div>
+  <div class="mnav open" id="mnav"><a href="https://government-benefits-scheme11.vercel.app/#/home" class="on">Home</a><a href="https://government-benefits-scheme11.vercel.app/#/farmer" class="">Farmer</a><a href="https://government-benefits-scheme11.vercel.app/#/student" class="">Student</a><a href="https://government-benefits-scheme11.vercel.app/#/schemes" class="">Schemes</a><a href="https://government-benefits-scheme11.vercel.app/#/check" class="">Eligibility</a><a href="https://government-benefits-scheme11.vercel.app/#/reminders" class="">Reminders</a><a href="https://government-benefits-scheme11.vercel.app/#/dashboard" class="">Dashboard</a></div>
+</header>
+<main id="app"><section class="hero"><div class="wrap">
+    <h1>Find Government Schemes You Are Eligible For</h1><p class="lead">Discover government benefits, scholarships, subsidies, and financial assistance based on your profile. Understand schemes easily and apply with confidence.</p>
+    <form class="sbox" data-form="homesearch" role="search"><input id="hq" type="search" placeholder="Search schemes, scholarships, benefits..." aria-label="Search"><button class="btn grn" type="submit"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><span>Search</span></button></form>
+   </div></section>
+   <div class="wrap">
+    <div class="aud">
+      <a class="audc" href="https://government-benefits-scheme11.vercel.app/#/farmer"><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9M12 12C12 8 9 6 5 6c0 4 3 6 7 6zM12 14c0-3 2-5 6-5 0 3-2 5-6 5z"></path></svg></span><div><h2>Farmer</h2><p>Explore agricultural schemes, subsidies, crop insurance, and financial support.</p></div></a>
+      <a class="audc" href="https://government-benefits-scheme11.vercel.app/#/student"><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"></path></svg></span><div><h2>Student</h2><p>Find scholarships, educational assistance, fee support, and student welfare schemes.</p></div></a>
+    </div>
+    <section class="blk"><h2>Quick access</h2><div class="qgrid">
+      <a class="q" href="https://government-benefits-scheme11.vercel.app/#/schemes"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><div><b>Scheme search</b><span>Search all schemes by name or keyword</span></div></a>
+      <a class="q" href="https://government-benefits-scheme11.vercel.app/#/check"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg><div><b>Eligibility checker</b><span>See which schemes match you</span></div></a>
+      <a class="q" href="https://government-benefits-scheme11.vercel.app/#/reminders"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0"></path></svg><div><b>Deadline reminders</b><span>Save schemes and get reminders</span></div></a>
+      <button class="q" data-a="voice"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg><div><b>Voice assistant</b><span>Ask questions by speaking</span></div></button>
+    </div></section>
+    <section class="blk"><h2>How it works</h2><div class="steps3">
+      <div class="stp"><h3>1. Tell us about yourself</h3><p>Answer a few simple questions.</p></div>
+      <div class="stp"><h3>2. See matching schemes</h3><p>We show if you are eligible, and why.</p></div>
+      <div class="stp"><h3>3. Get papers ready and apply</h3><p>Use the checklist and set a reminder.</p></div></div></section>
+    <div class="notice"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5M12 8v.01"></path></svg><div>Scheme details here follow official government sources. Amounts, rules and dates can change, so always confirm on the official website before you apply.</div></div>
+   </div></main>
+<footer><div class="wrap" id="foot"><p style="max-width:80ch">This website is an information guide and is not an official government website. Always apply only through the official links shown on each scheme.</p></div></footer>
+
+<button class="fab" id="fab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg><span>Assistant</span></button>
+<aside class="panel" id="panel" aria-label="Assistant"></aside>
+<div id="toastBox"></div>
+
+
+
+
+</body></html>
+------MultipartBoundary--n7IVE6uliVLzcrjYuNxsgJE4CBJlzNARu4dKwjqakA----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Sans+Kannada:wght@400;500;600&family=Noto+Sans+Telugu:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;500;600&display=swap
+
+@charset "utf-8";
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+1F00-1FFF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansdevanagari/v33/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3NaV_SNmI0b8QQCQmHN5TV_5Kl4-GIB.woff2") format("woff2"); unicode-range: U+900-97F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansdevanagari/v33/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3NaV_SNmI0b8QQCQmHN6jV_5Kl4-GIB.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansdevanagari/v33/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3NaV_SNmI0b8QQCQmHN5DV_5Kl4-A.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansdevanagari/v33/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3NaV_SNmI0b8QQCQmHN5TV_5Kl4-GIB.woff2") format("woff2"); unicode-range: U+900-97F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansdevanagari/v33/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3NaV_SNmI0b8QQCQmHN6jV_5Kl4-GIB.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansdevanagari/v33/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3NaV_SNmI0b8QQCQmHN5DV_5Kl4-A.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansdevanagari/v33/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3NaV_SNmI0b8QQCQmHN5TV_5Kl4-GIB.woff2") format("woff2"); unicode-range: U+900-97F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansdevanagari/v33/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3NaV_SNmI0b8QQCQmHN6jV_5Kl4-GIB.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Devanagari"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosansdevanagari/v33/TuG7UUFzXI5FBtUq5a8bjKYTZjtRU6Sgv3NaV_SNmI0b8QQCQmHN5DV_5Kl4-A.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Kannada"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanskannada/v32/8vIh7xs32H97qzQKnzfeXycxXZyUmySvZWItmf1fe6TVmgoD4F-YsX_ZG2GH.woff2") format("woff2"); unicode-range: U+951-952, U+964-965, U+B83, U+C80-CF3, U+1CD0, U+1CD2-1CD3, U+1CDA, U+1CF2, U+1CF4, U+200C-200D, U+20B9, U+25CC, U+A830-A835; }
+
+@font-face { font-family: "Noto Sans Kannada"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanskannada/v32/8vIh7xs32H97qzQKnzfeXycxXZyUmySvZWItmf1fe6TVmgoD9F-YsX_ZG2GH.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Kannada"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanskannada/v32/8vIh7xs32H97qzQKnzfeXycxXZyUmySvZWItmf1fe6TVmgoD-l-YsX_ZGw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Kannada"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanskannada/v32/8vIh7xs32H97qzQKnzfeXycxXZyUmySvZWItmf1fe6TVmgoD4F-YsX_ZG2GH.woff2") format("woff2"); unicode-range: U+951-952, U+964-965, U+B83, U+C80-CF3, U+1CD0, U+1CD2-1CD3, U+1CDA, U+1CF2, U+1CF4, U+200C-200D, U+20B9, U+25CC, U+A830-A835; }
+
+@font-face { font-family: "Noto Sans Kannada"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanskannada/v32/8vIh7xs32H97qzQKnzfeXycxXZyUmySvZWItmf1fe6TVmgoD9F-YsX_ZG2GH.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Kannada"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanskannada/v32/8vIh7xs32H97qzQKnzfeXycxXZyUmySvZWItmf1fe6TVmgoD-l-YsX_ZGw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Kannada"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanskannada/v32/8vIh7xs32H97qzQKnzfeXycxXZyUmySvZWItmf1fe6TVmgoD4F-YsX_ZG2GH.woff2") format("woff2"); unicode-range: U+951-952, U+964-965, U+B83, U+C80-CF3, U+1CD0, U+1CD2-1CD3, U+1CDA, U+1CF2, U+1CF4, U+200C-200D, U+20B9, U+25CC, U+A830-A835; }
+
+@font-face { font-family: "Noto Sans Kannada"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanskannada/v32/8vIh7xs32H97qzQKnzfeXycxXZyUmySvZWItmf1fe6TVmgoD9F-YsX_ZG2GH.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Kannada"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanskannada/v32/8vIh7xs32H97qzQKnzfeXycxXZyUmySvZWItmf1fe6TVmgoD-l-YsX_ZGw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Tamil"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstamil/v31/ieVp2YdFI3GCY6SyQy1KfStzYKZgzN1z4LKDbeZce-048cFpwFNLIdyzxg.woff2") format("woff2"); unicode-range: U+964-965, U+B82-BFA, U+200C-200D, U+20B9, U+25CC; }
+
+@font-face { font-family: "Noto Sans Tamil"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstamil/v31/ieVp2YdFI3GCY6SyQy1KfStzYKZgzN1z4LKDbeZce-048dlpwFNLIdyzxg.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Tamil"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstamil/v31/ieVp2YdFI3GCY6SyQy1KfStzYKZgzN1z4LKDbeZce-048ddpwFNLIdw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Tamil"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstamil/v31/ieVp2YdFI3GCY6SyQy1KfStzYKZgzN1z4LKDbeZce-048cFpwFNLIdyzxg.woff2") format("woff2"); unicode-range: U+964-965, U+B82-BFA, U+200C-200D, U+20B9, U+25CC; }
+
+@font-face { font-family: "Noto Sans Tamil"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstamil/v31/ieVp2YdFI3GCY6SyQy1KfStzYKZgzN1z4LKDbeZce-048dlpwFNLIdyzxg.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Tamil"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstamil/v31/ieVp2YdFI3GCY6SyQy1KfStzYKZgzN1z4LKDbeZce-048ddpwFNLIdw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Tamil"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstamil/v31/ieVp2YdFI3GCY6SyQy1KfStzYKZgzN1z4LKDbeZce-048cFpwFNLIdyzxg.woff2") format("woff2"); unicode-range: U+964-965, U+B82-BFA, U+200C-200D, U+20B9, U+25CC; }
+
+@font-face { font-family: "Noto Sans Tamil"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstamil/v31/ieVp2YdFI3GCY6SyQy1KfStzYKZgzN1z4LKDbeZce-048dlpwFNLIdyzxg.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Tamil"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstamil/v31/ieVp2YdFI3GCY6SyQy1KfStzYKZgzN1z4LKDbeZce-048ddpwFNLIdw.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Telugu"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstelugu/v30/0FlCVOGZlE2Rrtr-HmgkMWJNjJ5_RyT8o8c7fHkeg-esVARN5Ij9vyctgUg.woff2") format("woff2"); unicode-range: U+951-952, U+964-965, U+B83, U+C00-C7F, U+1CD5-1CD6, U+1CD8, U+1CDA, U+1CF2, U+200C-200D, U+25CC; }
+
+@font-face { font-family: "Noto Sans Telugu"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstelugu/v30/0FlCVOGZlE2Rrtr-HmgkMWJNjJ5_RyT8o8c7fHkeg-esVARf5Ij9vyctgUg.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Telugu"; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstelugu/v30/0FlCVOGZlE2Rrtr-HmgkMWJNjJ5_RyT8o8c7fHkeg-esVARR5Ij9vyct.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Telugu"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstelugu/v30/0FlCVOGZlE2Rrtr-HmgkMWJNjJ5_RyT8o8c7fHkeg-esVARN5Ij9vyctgUg.woff2") format("woff2"); unicode-range: U+951-952, U+964-965, U+B83, U+C00-C7F, U+1CD5-1CD6, U+1CD8, U+1CDA, U+1CF2, U+200C-200D, U+25CC; }
+
+@font-face { font-family: "Noto Sans Telugu"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstelugu/v30/0FlCVOGZlE2Rrtr-HmgkMWJNjJ5_RyT8o8c7fHkeg-esVARf5Ij9vyctgUg.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Telugu"; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstelugu/v30/0FlCVOGZlE2Rrtr-HmgkMWJNjJ5_RyT8o8c7fHkeg-esVARR5Ij9vyct.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Noto Sans Telugu"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstelugu/v30/0FlCVOGZlE2Rrtr-HmgkMWJNjJ5_RyT8o8c7fHkeg-esVARN5Ij9vyctgUg.woff2") format("woff2"); unicode-range: U+951-952, U+964-965, U+B83, U+C00-C7F, U+1CD5-1CD6, U+1CD8, U+1CDA, U+1CF2, U+200C-200D, U+25CC; }
+
+@font-face { font-family: "Noto Sans Telugu"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstelugu/v30/0FlCVOGZlE2Rrtr-HmgkMWJNjJ5_RyT8o8c7fHkeg-esVARf5Ij9vyctgUg.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Noto Sans Telugu"; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url("https://fonts.gstatic.com/s/notosanstelugu/v30/0FlCVOGZlE2Rrtr-HmgkMWJNjJ5_RyT8o8c7fHkeg-esVARR5Ij9vyct.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+------MultipartBoundary--n7IVE6uliVLzcrjYuNxsgJE4CBJlzNARu4dKwjqakA----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-1398a388-825f-4a2a-ad97-faf5b4243443@mhtml.blink
+
+@charset "utf-8";
+
+:root { --navy: #0B2545; --navy2: #13315C; --green: #2E7D5B; --green-bg: #E7F3ED; --bg: #F3F5F8; --card: #fff; --line: #DDE3EA; --text: #1B2733; --muted: #566474; --amber: #7A5200; --amber-bg: #FFF4DB; --red: #9F2427; --red-bg: #FCEBEB; --blue-bg: #E8EEF7; --r: 10px; --shadow: 0 1px 2px rgba(11,37,69,.06),0 4px 14px rgba(11,37,69,.05); }
+
+* { box-sizing: border-box; }
+
+html { text-size-adjust: 100%; }
+
+body { margin: 0px; background: var(--bg); color: var(--text); font: 16px / 1.55 Inter, "Noto Sans Devanagari", "Noto Sans Kannada", "Noto Sans Telugu", "Noto Sans Tamil", system-ui, -apple-system, "Segoe UI", sans-serif; }
+
+h1, h2, h3 { line-height: 1.25; margin: 0px; color: var(--navy); letter-spacing: -0.01em; }
+
+h1 { font-size: clamp(1.7rem, 4.4vw, 2.6rem); font-weight: 700; }
+
+h2 { font-size: 1.3rem; font-weight: 650; }
+
+h3 { font-size: 1.05rem; font-weight: 600; }
+
+p { margin: 0px; }
+
+a { color: var(--navy2); }
+
+button, input, select { font: inherit; color: inherit; }
+
+:focus-visible { outline: rgb(60, 123, 217) solid 3px; outline-offset: 2px; border-radius: 6px; }
+
+.wrap { max-width: 1120px; margin: 0px auto; padding: 0px 20px; }
+
+svg.i { width: 20px; height: 20px; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: 0 0 auto; }
+
+header.top { background: rgb(255, 255, 255); border-bottom: 1px solid var(--line); position: sticky; top: 0px; z-index: 30; }
+
+.bar { display: flex; align-items: center; gap: 16px; min-height: 64px; }
+
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); font-weight: 650; line-height: 1.2; max-width: 260px; font-size: 0.95rem; }
+
+.brand .logo { width: 36px; height: 36px; border-radius: 9px; background: var(--navy); color: rgb(255, 255, 255); display: grid; place-items: center; flex: 0 0 auto; }
+
+nav.main { display: none; gap: 2px; margin-left: auto; }
+
+nav.main a { padding: 8px 11px; border-radius: 8px; text-decoration: none; color: var(--muted); font-weight: 500; font-size: 0.92rem; }
+
+nav.main a:hover { background: var(--bg); color: var(--navy); }
+
+nav.main a.on { color: var(--navy); background: var(--blue-bg); }
+
+.lang { display: flex; align-items: center; gap: 6px; margin-left: auto; color: var(--muted); }
+
+.lang select { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; background: rgb(255, 255, 255); min-height: 40px; }
+
+.burger { background: none; border: 1px solid var(--line); border-radius: 8px; width: 40px; height: 40px; display: grid; place-items: center; cursor: pointer; color: var(--navy); }
+
+.mnav { display: none; border-top: 1px solid var(--line); background: rgb(255, 255, 255); padding: 8px 20px 14px; }
+
+.mnav.open { display: block; }
+
+.mnav a { display: block; padding: 12px 4px; text-decoration: none; color: var(--text); border-bottom: 1px solid var(--bg); font-weight: 500; }
+
+@media (min-width: 960px) {
+  nav.main { display: flex; }
+  .lang { margin-left: 8px; }
+  .burger { display: none; }
+  .mnav { display: none !important; }
+}
+
+.alertbar { background: var(--amber-bg); border-bottom: 1px solid rgb(240, 221, 168); color: var(--amber); font-size: 0.92rem; }
+
+.alertbar .wrap { display: flex; gap: 12px; align-items: center; padding-top: 8px; padding-bottom: 8px; }
+
+.alertbar button { margin-left: auto; background: none; border: 0px; cursor: pointer; color: inherit; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 9px 16px; border-radius: 9px; border: 1px solid var(--line); background: rgb(255, 255, 255); color: var(--navy); font-weight: 600; cursor: pointer; text-decoration: none; transition: background 0.15s, border-color 0.15s; }
+
+.btn:hover { background: var(--bg); }
+
+.btn.pri { background: var(--navy); border-color: var(--navy); color: rgb(255, 255, 255); }
+
+.btn.pri:hover { background: var(--navy2); }
+
+.btn.grn { background: var(--green); border-color: var(--green); color: rgb(255, 255, 255); }
+
+.btn.sm { min-height: 36px; padding: 6px 12px; font-size: 0.9rem; }
+
+.btn.on { background: var(--green-bg); border-color: rgb(191, 221, 206); color: rgb(31, 98, 68); }
+
+.btn.ghost { border-color: transparent; background: transparent; }
+
+.hero { background: var(--navy); color: rgb(255, 255, 255); padding: 44px 0px 90px; }
+
+.hero h1 { color: rgb(255, 255, 255); max-width: 18ch; }
+
+.hero p.lead { color: rgb(201, 213, 230); max-width: 60ch; margin-top: 14px; font-size: 1.05rem; }
+
+.sbox { display: flex; gap: 8px; background: rgb(255, 255, 255); border-radius: 12px; padding: 6px; margin-top: 26px; max-width: 640px; }
+
+.sbox input { flex: 1 1 0%; min-width: 0px; border: 0px; padding: 10px 12px; font-size: 1rem; background: transparent; color: var(--text); }
+
+.sbox input:focus { outline: none; }
+
+.sbox:focus-within { outline: rgb(127, 176, 240) solid 3px; }
+
+.aud { display: grid; gap: 16px; margin-top: -56px; }
+
+@media (min-width: 720px) {
+  .aud { grid-template-columns: 1fr 1fr; }
+}
+
+.audc { display: flex; gap: 16px; align-items: flex-start; background: rgb(255, 255, 255); border: 1px solid var(--line); border-radius: 14px; padding: 22px; box-shadow: var(--shadow); text-decoration: none; color: inherit; transition: border-color 0.15s; }
+
+.audc:hover { border-color: var(--green); }
+
+.audc .ico { width: 48px; height: 48px; border-radius: 12px; background: var(--green-bg); color: var(--green); display: grid; place-items: center; flex: 0 0 auto; }
+
+.audc .ico svg { width: 26px; height: 26px; }
+
+.audc p { color: var(--muted); margin-top: 4px; }
+
+section.blk { margin-top: 44px; }
+
+.qgrid { display: grid; gap: 12px; margin-top: 14px; }
+
+@media (min-width: 560px) {
+  .qgrid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 960px) {
+  .qgrid { grid-template-columns: repeat(4, 1fr); }
+}
+
+.q { display: flex; gap: 12px; align-items: flex-start; text-align: left; background: rgb(255, 255, 255); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; cursor: pointer; text-decoration: none; color: inherit; }
+
+.q:hover { border-color: rgb(183, 195, 210); }
+
+.q svg { color: var(--navy2); margin-top: 2px; }
+
+.q b { display: block; color: var(--navy); font-weight: 600; }
+
+.q span { color: var(--muted); font-size: 0.9rem; }
+
+.steps3 { display: grid; gap: 16px; margin-top: 14px; }
+
+@media (min-width: 720px) {
+  .steps3 { grid-template-columns: repeat(3, 1fr); }
+}
+
+.stp { border-left: 3px solid var(--green); padding: 2px 0px 2px 14px; }
+
+.stp p { color: var(--muted); margin-top: 4px; font-size: 0.95rem; }
+
+.notice { display: flex; gap: 12px; background: var(--blue-bg); border-radius: var(--r); padding: 14px 16px; color: var(--navy); font-size: 0.93rem; margin-top: 30px; }
+
+.page { padding: 28px 0px 90px; }
+
+.ptitle { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+
+.ptitle p { color: var(--muted); margin-top: 4px; max-width: 70ch; }
+
+.layout { display: grid; gap: 22px; }
+
+@media (min-width: 960px) {
+  .layout { grid-template-columns: 340px 1fr; align-items: start; }
+  .layout .sticky { position: sticky; top: 84px; }
+}
+
+.card { background: rgb(255, 255, 255); border: 1px solid var(--line); border-radius: var(--r); padding: 18px; box-shadow: var(--shadow); }
+
+.card.flat { box-shadow: none; }
+
+.field { margin-bottom: 14px; }
+
+.field label { display: block; font-weight: 500; margin-bottom: 5px; font-size: 0.93rem; }
+
+.field input, .field select { width: 100%; border: 1px solid rgb(197, 206, 217); border-radius: 8px; padding: 10px 12px; background: rgb(255, 255, 255); min-height: 44px; }
+
+.field input:focus, .field select:focus { border-color: var(--navy2); }
+
+.hint { color: var(--muted); font-size: 0.83rem; margin-top: 4px; }
+
+.err { background: var(--red-bg); color: var(--red); padding: 10px 12px; border-radius: 8px; font-size: 0.92rem; margin-bottom: 12px; }
+
+.row2 { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0px 0px 16px; }
+
+.chip { border: 1px solid var(--line); background: rgb(255, 255, 255); border-radius: 999px; padding: 6px 13px; font-size: 0.88rem; cursor: pointer; color: var(--text); min-height: 34px; }
+
+.chip.on { background: var(--navy); border-color: var(--navy); color: rgb(255, 255, 255); }
+
+.cards { display: grid; gap: 14px; }
+
+@media (min-width: 720px) {
+  .cards.two { grid-template-columns: 1fr 1fr; }
+}
+
+.sc { display: flex; flex-direction: column; gap: 10px; background: rgb(255, 255, 255); border: 1px solid var(--line); border-radius: var(--r); padding: 18px; }
+
+.sc .hd { display: flex; gap: 10px; justify-content: space-between; align-items: flex-start; }
+
+.sc h3 a { text-decoration: none; color: var(--navy); }
+
+.sc h3 a:hover { text-decoration: underline; }
+
+.dept { color: var(--muted); font-size: 0.84rem; }
+
+.sc .desc { color: rgb(52, 65, 79); font-size: 0.95rem; }
+
+.meta { display: grid; gap: 6px; font-size: 0.9rem; }
+
+.meta div { display: flex; gap: 8px; }
+
+.meta b { font-weight: 600; min-width: 74px; color: var(--navy); }
+
+.clamp { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+.acts { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; padding-top: 4px; }
+
+.badge { display: inline-flex; align-items: center; gap: 5px; padding: 3px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
+
+.b-elig { background: var(--green-bg); color: rgb(31, 98, 68); }
+
+.b-may { background: var(--amber-bg); color: var(--amber); }
+
+.b-not { background: var(--red-bg); color: var(--red); }
+
+.b-miss { background: var(--blue-bg); color: var(--navy2); }
+
+.b-none { background: rgb(237, 240, 244); color: var(--muted); }
+
+.why { font-size: 0.9rem; background: var(--bg); border-radius: 8px; padding: 10px 12px; color: rgb(52, 65, 79); }
+
+.why ul { margin: 6px 0px 0px; padding-left: 18px; }
+
+.dgrid { display: grid; gap: 18px; }
+
+@media (min-width: 960px) {
+  .dgrid { grid-template-columns: 1fr 340px; align-items: start; }
+}
+
+.sec { margin-bottom: 18px; }
+
+.sec h2 { margin-bottom: 10px; font-size: 1.15rem; }
+
+.rl { list-style: none; margin: 0px; padding: 0px; display: grid; gap: 8px; }
+
+.rl li { display: flex; gap: 10px; align-items: flex-start; }
+
+.mk { flex: 0 0 auto; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: 0.78rem; font-weight: 700; margin-top: 1px; }
+
+.mk.p { background: var(--green-bg); color: rgb(31, 98, 68); }
+
+.mk.f { background: var(--red-bg); color: var(--red); }
+
+.mk.u { background: rgb(237, 240, 244); color: var(--muted); }
+
+.mk.c { background: var(--amber-bg); color: var(--amber); }
+
+.doc { display: flex; gap: 12px; padding: 12px 0px; border-bottom: 1px solid var(--bg); }
+
+.doc:last-child { border-bottom: 0px; }
+
+.doc input { width: 22px; height: 22px; margin-top: 2px; accent-color: var(--green); flex: 0 0 auto; }
+
+.doc .nm { font-weight: 600; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+.doc .ds { color: rgb(52, 65, 79); font-size: 0.92rem; }
+
+.doc .wh { color: var(--muted); font-size: 0.85rem; }
+
+.prog { height: 8px; background: rgb(230, 235, 241); border-radius: 99px; overflow: hidden; margin: 6px 0px 8px; }
+
+.prog i { display: block; height: 100%; background: var(--green); }
+
+ol.ap { margin: 0px; padding-left: 22px; display: grid; gap: 8px; }
+
+.gl { font-size: 0.9rem; color: rgb(52, 65, 79); display: grid; gap: 6px; }
+
+.back { background: none; border: 0px; color: var(--navy2); cursor: pointer; font-weight: 600; padding: 0px; margin-bottom: 12px; display: inline-flex; gap: 6px; align-items: center; }
+
+.dash { display: grid; gap: 16px; }
+
+@media (min-width: 800px) {
+  .dash { grid-template-columns: 1fr 1fr; }
+  .dash .wide { grid-column: 1 / -1; }
+}
+
+.li { display: flex; justify-content: space-between; gap: 10px; align-items: center; padding: 10px 0px; border-bottom: 1px solid var(--bg); }
+
+.li:last-child { border-bottom: 0px; }
+
+.li a { font-weight: 600; text-decoration: none; color: var(--navy); }
+
+.li small { color: var(--muted); display: block; }
+
+.empty { color: var(--muted); font-size: 0.93rem; }
+
+.ctr { display: flex; gap: 18px; flex-wrap: wrap; }
+
+.ctr div { min-width: 80px; }
+
+.ctr b { display: block; font-size: 1.5rem; color: var(--navy); }
+
+.ctr span { font-size: 0.82rem; color: var(--muted); }
+
+footer { border-top: 1px solid var(--line); background: rgb(255, 255, 255); padding: 22px 0px 90px; color: var(--muted); font-size: 0.88rem; margin-top: 40px; }
+
+.fab { position: fixed; right: 18px; bottom: 18px; z-index: 40; display: flex; gap: 8px; align-items: center; background: var(--green); color: rgb(255, 255, 255); border: 0px; border-radius: 999px; padding: 13px 18px; font-weight: 600; cursor: pointer; box-shadow: rgba(11, 37, 69, 0.28) 0px 6px 20px; }
+
+.panel { position: fixed; z-index: 50; right: 0px; bottom: 0px; top: 0px; width: 100%; max-width: 420px; background: rgb(255, 255, 255); border-left: 1px solid var(--line); display: none; flex-direction: column; box-shadow: rgba(11, 37, 69, 0.15) -8px 0px 30px; }
+
+.panel.open { display: flex; }
+
+@media (max-width: 520px) {
+  .panel { max-width: none; }
+}
+
+.ph { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-bottom: 1px solid var(--line); background: var(--navy); color: rgb(255, 255, 255); }
+
+.ph b { font-weight: 600; }
+
+.ph button { background: none; border: 0px; color: rgb(255, 255, 255); cursor: pointer; padding: 6px; border-radius: 8px; }
+
+.ph .sp { margin-left: auto; display: flex; gap: 4px; }
+
+.msgs { flex: 1 1 0%; overflow: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; background: var(--bg); }
+
+.m { max-width: 88%; padding: 10px 13px; border-radius: 12px; font-size: 0.95rem; white-space: pre-wrap; }
+
+.m.u { align-self: flex-end; background: var(--navy); color: rgb(255, 255, 255); border-bottom-right-radius: 4px; }
+
+.m.a { align-self: flex-start; background: rgb(255, 255, 255); border: 1px solid var(--line); border-bottom-left-radius: 4px; }
+
+.m .lk { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+
+.m .lk a { font-size: 0.82rem; background: var(--blue-bg); border-radius: 99px; padding: 4px 10px; text-decoration: none; }
+
+.m .say { background: none; border: 0px; color: var(--muted); cursor: pointer; margin-top: 6px; display: inline-flex; gap: 4px; align-items: center; font-size: 0.82rem; padding: 2px 0px; }
+
+.sug { display: flex; gap: 6px; overflow-x: auto; padding: 8px 14px; border-top: 1px solid var(--line); background: rgb(255, 255, 255); }
+
+.sug .chip { white-space: nowrap; font-size: 0.82rem; }
+
+.vrow { display: flex; align-items: center; gap: 10px; padding: 8px 14px; background: rgb(255, 255, 255); border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--muted); }
+
+.vrow label { display: flex; gap: 6px; align-items: center; }
+
+.ibar { display: flex; gap: 8px; padding: 10px 14px; border-top: 1px solid var(--line); background: rgb(255, 255, 255); align-items: center; }
+
+.ibar input { flex: 1 1 0%; min-width: 0px; border: 1px solid rgb(197, 206, 217); border-radius: 22px; padding: 10px 14px; min-height: 44px; }
+
+.mic { width: 48px; height: 48px; border-radius: 50%; border: 0px; background: var(--navy); color: rgb(255, 255, 255); display: grid; place-items: center; cursor: pointer; flex: 0 0 auto; }
+
+.mic.live { background: rgb(179, 38, 30); animation: 1.4s ease 0s infinite normal none running pulse; }
+
+@keyframes pulse { 
+  0% { box-shadow: rgba(179, 38, 30, 0.4) 0px 0px 0px 0px; }
+  100% { box-shadow: rgba(179, 38, 30, 0) 0px 0px 0px 14px; }
+}
+
+.iconbtn { width: 44px; height: 44px; border-radius: 50%; border: 0px; background: var(--green); color: rgb(255, 255, 255); display: grid; place-items: center; cursor: pointer; flex: 0 0 auto; }
+
+.live-t { color: rgb(179, 38, 30); font-weight: 600; }
+
+.toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: 84px; background: var(--navy); color: rgb(255, 255, 255); padding: 10px 16px; border-radius: 10px; z-index: 70; max-width: 90vw; font-size: 0.92rem; box-shadow: var(--shadow); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: auto ease 0s 1 normal none running none !important; transition: none !important; }
+}
+------MultipartBoundary--n7IVE6uliVLzcrjYuNxsgJE4CBJlzNARu4dKwjqakA------
